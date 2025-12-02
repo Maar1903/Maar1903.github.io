@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Página de contacto y formulario de Boulangerie Dy-Mar">
+    <title>Contacto - Boulangerie Dy-Mar</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;1,400&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <header class="barra-principal">
+        <div class="logo-contenedor">
+            <a href="inicio.html" class="nombre-sitio">BOULANGERIE DY-MAR</a>
+        </div>
+
+        <nav class="navegacion-links">
+            <ul class="lista-enlaces">
+                <li><a href="Promociones_Ofertas.html">PROMOCIONES</a></li>
+                <li><a href="Pedidos_enLínea.html">TIENDA EN LÍNEA</a></li>
+                <li><a href="Contacto.html">CONTACTO</a></li>
+            </ul>
+        </nav>
+
+        <a href="Pedidos_enLínea.html" class="carrito-header">
+        <i class="fas fa-shopping-cart"></i> 
+        Mi Carrito
+        <span class="carrito-total">($0.00)</span>
+    </a>
+
+    </header>
+    
+    <main class="seccion-contacto">
+        
+        <div class="encabezado-formulario">
+        </div>
+            <div class="contenedor-formulario-tarjeta">
+            <h1 class="titulo-principal">CONTÁCTANOS</h1>
+            <p class="parrafo-contacto">¡Contáctanos! Estamos aquí para ayudarte.</p>
+
+
+        <form action="/enviar-formulario" method="post" class="formulario">
+            
+            <div class="campo">
+                <input type="text" placeholder="Tu nombre aquí" name="nombre" required>
+                <span class="icono-campo">&#128100;</span> 
+            </div>
+
+            <div class="campo">
+                <input type="email" placeholder="Tu e-mail aquí" name="email" required>
+                <span class="icono-campo">&#9993;</span>
+            </div>
+
+            <div class="campo">
+                <input type="tel" placeholder="Tu teléfono aquí" name="telefono">
+                <span class="icono-campo">&#128241;</span>
+            </div>
+
+            <div class="campo mensaje-campo">
+                <textarea placeholder="Tu mensaje aquí" name="mensaje" rows="6" required></textarea>
+            </div>
+            <button type="submit" class="boton-enviar">ENVIAR MENSAJE</button>
+            
+        </form>
+        </div>
+        
+    <div class="info-adicional">
+    </div>
+        <div class="contenedor-horario-tarjeta">
+            <h4 class="titulo-tabla">HORARIOS DE ATENCIÓN</h4>
+            
+            <table class="tabla-horarios">
+                <thead>
+                    <tr>
+                        <th class="encabezado-dia">DÍA</th>
+                        <th class="encabezado-horario">HORARIO</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Lunes a Viernes</td>
+                        <td>6:30 a.m. a 8:30 p.m.</td>
+                    </tr>
+                    <tr>
+                        <td>Sábados</td>
+                        <td>6:30 a.m. a 7:30 p.m.</td>
+                    </tr>
+                    <tr>
+                        <td class="dia-especial">Domingos / Feriados</td>
+                        <td class="horario-especial">Cerrado</td>
+                    </tr>
+                </tbody>
+            </table>
+            </div>
+    </main>
+    <footer class="pie-de-pagina">
+        <div class="contenedor-columnas">
+            
+            <div class="columna logo-footer">
+                <div class="logo-y-nombre">
+                    <img src="imagenes/Imagen_de_pan.png" alt="Logo Dy-Mar" class="imagen-logo-footer">
+                    <h3 class="nombre-dy-mar">Dy-Mar</h3> 
+                </div>
+                <p class="tipo-negocio">¡Calidad y sabor en cada bocado!</p>
+                <p class="texto-adicional">Horneando felicidad desde 2024.</p>
+            </div>
+
+            <div class="columna">
+                <h4>HORARIOS EN TIENDA</h4>
+                <p>Lunes a Viernes</p>
+                <p>6:30 a.m. a 8:30 p.m.</p>
+                <p>Sábados</p>
+                <p>6:30 a.m. a 7:30 p.m.</p>
+                <p class="dia-contacto">Domingos / Feriados: Cerrado</p>
+            </div>
+
+            <div class="footer-columna">
+            <h3>Contacto</h3>
+            <p>📧 info@dymar.com</p>
+            <p>📞 +1 (555) 123-4567</p>
+        </div>
+
+        <div class="footer-columna">
+            <h3>Síguenos</h3>
+            <p class="redes-handle"><a href="#" target="_blank">@DyMar_Panama</a></p>
+            <p class="hashtag"><a href="#" target="_blank">#BoulangerieDyMar</a></p>
+        </div>
+
+    </div>
+    
+   <div class="copyright-seccion">
+        <p class="copyright-texto">
+            &copy; 2025 Boulangerie Dy-Mar. Todos los Derechos Reservados.
+        </p>
+    </div>
+</footer>
+</body>
+</html>

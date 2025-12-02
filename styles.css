@@ -1,0 +1,1042 @@
+/* ========== ESTILOS GLOBALES Y FUENTES ============= */
+
+/* 1. Fondo de toda la página  */
+body {
+    background-color: #D2B48C; 
+    font-family: 'Lato', sans-serif; /* Fuente por defecto para el cuerpo */
+    color: #333; 
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Estilo base para todos los enlaces */
+a {
+    text-decoration: none;
+    color: inherit; 
+    transition: color 0.3s;
+}
+
+/* 3. Estilos base para los contenedores de cabecera y pie  */
+.barra-principal, 
+.pie-de-pagina {
+    background-color: #f7f7f7; 
+    color: #333; 
+}
+
+/* ============ ESTILO DE LA SECCIÓN PRINCIPAL (HERO SECTION) =============== */
+
+.hero-section {
+    background-image: url(imagenes/barra-pan-fresas_948735-205833.jpg);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    min-height: 500px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center; 
+    color: white;
+    position: relative; 
+}
+
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Capa semi-transparente negra */
+    z-index: 1; 
+}
+
+.hero-contenido {
+    position: relative; 
+    z-index: 2; 
+    padding: 50px 20px;
+}
+
+/* Estilo para "Sabores Únicos" */
+.subtitulo-hero {
+    font-family: 'Dancing Script';
+    
+    font-size: 4em; 
+    color: #FFD700; 
+    margin-bottom: 5px;
+    line-height: 1;
+}
+
+/* Estilo para "PANADERÍA Y REPOSTERÍA EN PANAMÁ" */
+.titulo-hero {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em; 
+    font-weight: 700; 
+    color: white; 
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+/* =========== HERO SECTION CON CARRUSEL DE IMÁGENES Y TRANSICIÓN =============== */
+.hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 550px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden; 
+}
+
+.hero-slideshow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0; 
+    transition: opacity 1.5s ease-in-out; 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: slideAnimation 15s infinite; 
+}
+
+.hero-slide:nth-child(1) {
+    background-image: url(imagenes/pan-casero-recien-horneado-primerisimo-plano_708697-418.jpg);
+    animation-delay: 0s; 
+}
+
+.hero-slide:nth-child(2) {
+    background-image: url(imagenes/pngtree-several-plates-of-cakes-sitting-on-a-table-picture-image_2645574.jpg);
+    animation-delay: 7.5s; 
+}
+
+/* Aplica un filtro de sombra a las imágenes del carrusel */
+.hero-slide::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Capa negra semi-transparente para la sombra */
+    z-index: 1; 
+}
+
+/* Muestra las imágenes en rotación */
+@keyframes slideAnimation {
+    0% { opacity: 0; } 
+    8% { opacity: 1; } 
+    33% { opacity: 1; } 
+    41% { opacity: 0; } 
+    100% { opacity: 0; } 
+}
+
+/* Ajustes para cada slide individual en el carrusel */
+.hero-slide:nth-child(1) {
+    animation-delay: 0s;
+}
+.hero-slide:nth-child(2) {
+    animation-delay: 7.5s; 
+}
+
+
+/* El contenido de texto siempre se mostrará por encima de las imágenes */
+.hero-contenido {
+    position: relative;
+    z-index: 2; 
+    max-width: 800px;
+    padding: 20px;
+}
+
+.titulo-cursiva {
+    font-family: 'Dancing Script';
+    font-size: 3.5em;
+    color: #f1e4c3; 
+    margin-bottom: 5px;
+    line-height: 1;
+}
+
+.titulo-principal {
+    font-family: 'Playfair Display', serif; 
+    font-size: 3em;
+    color: white;
+    margin-top: 0;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+.hero-section p {
+    font-family: 'Lato', sans-serif;
+    color: white;
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+/* ============= ESTILO DE LA SECCIÓN BLANCA INFERIOR (PRODUCTOS) =============== */
+
+.seccion-blanca-inicio {
+    background-color: white; 
+    padding: 60px 20px;
+    text-align: center; 
+}
+
+/* 1. Estilo del Subtítulo "Productos Destacados" */
+.subtitulo-destacado {
+    font-family: 'Dancing Script';
+    font-size: 3em; 
+    color: #333333; 
+    text-align: center;
+    margin-bottom: 40px; 
+}
+
+/* 2. Estructura de la Cuadrícula de Productos */
+.productos-cuadricula {
+    display: flex; 
+    justify-content: center; 
+    gap: 30px; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 3. Estilo de cada Tarjeta de Producto */
+.producto-card {
+    width: 30%; 
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.producto-card img {
+    width: 100%; 
+    height: auto;
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+/* 4. Estilo de Nombre y Precio (Dancing Script y Gris) */
+.nombre-producto, .precio-producto {
+    font-family: 'Dancing Script', cursive; 
+    color: #666666; /* Color Gris */
+    margin: 5px 0;
+}
+
+.nombre-producto {
+    font-size: 1.8em; 
+    font-weight: 700;
+}
+
+.precio-producto {
+    font-size: 1.5em; 
+}
+
+/* ============= ESTILO DEL MENÚ DE NAVEGACIÓN (HEADER) ================= */
+
+/* 4. Barra principal */
+.barra-principal {
+    background-color: #D2B48C; 
+    
+    display: flex; 
+
+    align-items: center; 
+    padding: 15px 40px; 
+    
+    max-width: 1300px; 
+    margin: 0 auto;
+}
+
+/* 5. Estilo del Nombre */
+.nombre-sitio {
+    font-family: 'Playfair Display', serif; 
+    font-size: 1.5em; 
+    font-weight: 700;
+    color: #960018; 
+    text-decoration: none; 
+    transition: color 0.3s;
+}
+
+/* 5.1: Pseudoclase :hover para el logo */
+.nombre-sitio:hover {
+    color: #D2B48C; 
+}
+
+/* 6. Alineación y espaciado de los enlaces */
+.lista-enlaces {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    margin-left: 400px;
+    display: flex; 
+    gap: 30px; 
+}
+
+/* 7. Estilo de los enlaces individuales */
+.navegacion-links a {
+    color: #333;
+    font-family: 'Lato', sans-serif; 
+    font-size: 1em; 
+    font-weight: bold; 
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    transition: color 0.3s
+}
+
+.navegacion-links a:hover {
+    color: #960018; 
+}
+
+/* ============= ESTILO DE LA SECCIÓN DE CONTACTO (FORMULARIO) ================= */
+
+.seccion-contacto {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+
+/* 9. Estilo del título: 'CONTÁCTANOS' */
+.titulo-principal {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 4em; 
+    color: #333; 
+    margin-top: 0;
+}
+
+/* 10. Estilo del Párrafo Inferior */
+.parrafo-contacto {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.seccion-contacto {
+    padding-bottom: 50px; /* Asegura que haya espacio debajo de la tarjeta */
+}
+
+.contenedor-formulario-tarjeta {
+    /* Fondo y bordes */
+    background-color: #FFFFFF; 
+    border-radius: 12px;      
+    
+    /* Centrado y Ancho */
+    width: 90%;                /* Ancho que ocupará la tarjeta */
+    max-width: 650px;          /* Límite para que no sea muy ancho en escritorios grandes */
+    margin: 30px auto;         /* Centra la tarjeta horizontalmente */
+    
+    /* Espacio interno para que los campos no se peguen a los bordes */
+    padding: 30px 40px; 
+    
+    /* Sombra para que se vea "flotando" sobre el fondo */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); 
+}
+
+.contenedor-horario-tarjeta {
+    /* Fondo y bordes */
+    background-color: #FFFFFF; 
+    border-radius: 12px;       
+    
+    /* Centrado y Ancho */
+    width: 90%;                /* Ancho que ocupará la tarjeta */
+    max-width: 550px;          /* Límite para que no sea muy ancho en escritorios grandes */
+    margin: 30px auto;         /* Centra la tarjeta horizontalmente */
+    
+    /* Espacio interno para que los campos no se peguen a los bordes */
+    padding: 30px 40px; 
+    
+    /* Sombra para que se vea "flotando" sobre el fondo */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); 
+}
+
+/* --- Estilos del Formulario --- */
+
+.formulario {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.campo {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+/* 11. Estilo de los campos de texto e email */
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario input[type="tel"],
+.formulario textarea {
+    width: 100%;
+    padding: 15px 40px 15px 15px; 
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: 'Lato', sans-serif;
+    font-size: 1em;
+    box-sizing: border-box; 
+    resize: vertical;
+}
+
+/* 12. Estilo de los íconos dentro del campo */
+.icono-campo {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777;
+    font-size: 1.2em;
+}
+
+/* 13. Estilo del botón ENVIAR */
+.boton-enviar {
+    background-color: #333;
+    color: white; 
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+.boton-enviar:hover {
+    background-color: #555;
+}
+
+/* ============= ESTILO DEL PIE DE PÁGINA (FOOTER)  ================== */
+
+/* 1. Pie de página principal (Fondo GRIS Oscuro y Letra Blanca) */
+.pie-de-pagina {
+    background-color: #333333; 
+    padding: 40px 60px 20px 60px; 
+    color: white; 
+}
+
+/* 2. Estructura de Columnas (Flexbox) */
+.contenedor-columnas {
+    display: flex; 
+    justify-content: space-around; 
+    text-align: left;
+    padding-bottom: 30px;
+    max-width: 1300px; 
+    margin: 0 auto;
+}
+
+.columna {
+    width: 20%;
+    min-width: 180px; 
+}
+
+/* 3. Columna del Logo - Punto de referencia para posicionar la imagen */
+.columna.logo-footer {
+    position: relative; 
+    display: flex; 
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* 4. Contenedor del Título */
+.logo-y-nombre {
+    margin-bottom: 5px; 
+    position: relative; 
+    display: flex; 
+    align-items: center;
+}
+
+/* 5. Estilo de la imagen del logo (Posicionamiento Absoluto) */
+.imagen-logo-footer {
+    position: absolute; 
+    bottom: -80px; 
+    height: 200px;
+    width: auto;
+}
+
+/* 6. Estilo del nombre 'Dy-Mar' (Playfair Display) */
+.nombre-dy-mar {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em; 
+    font-weight: 700;
+    color: white; 
+    margin-bottom: 0; 
+}
+
+/* 7. Estilo de los encabezados de las columnas (Playfair Display) */
+.pie-de-pagina h4, .pie-de-pagina h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    color: #D2B48C; 
+    border-bottom: 2px solid #D2B48C; 
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+
+.nombre-dy-mar {
+    color: white; 
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+
+/* 8. Estilo de los textos normales, párrafos y enlaces (Lato) */
+.pie-de-pagina a, .pie-de-pagina p, .tipo-negocio {
+    font-family: 'Lato', sans-serif;
+    color: white; 
+    text-decoration: none;
+    font-size: 0.9em;
+    line-height: 1.8;
+}
+
+.pie-de-pagina ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* 9. Estilo de los íconos y Redes Sociales */
+.redes-sociales {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+/* 9.1: Efecto Hover para Enlaces y Redes */
+.pie-de-pagina a:hover {
+    color: #D2B48C; 
+    text-decoration: underline; 
+}
+
+
+/* 10. Sección de Derechos Reservados (Copyright) */
+.copyright-seccion {
+    border-top: 1px solid rgba(255, 255, 255, 0.4); 
+    padding-top: 15px;
+    text-align: center;
+}
+
+.copyright-texto {
+    font-family: 'Lato', sans-serif;
+    font-size: 0.8em;
+    color: white;
+    margin: 0;
+} 
+
+/* ============ ESTILO DE LA SECCIÓN DE PROMOCIÓN =============== */
+
+.promocion-section {
+
+    margin-top: 50px;
+
+    background-image: url(imagenes/pan-recien-horneado-vida-sencilla-autentica_962764-96006.jpg); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 400px;
+    
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    padding: 20px 50px;
+    position: relative; 
+    z-index: 0; 
+}
+
+/* La capa de "sombra" */
+.promocion-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3); /* Capa negra semi-transparente */
+    z-index: 1; 
+}
+
+.promocion-contenido {
+    
+    position: relative; 
+    z-index: 2; 
+    
+    background-color: rgba(255, 255, 255, 0.9); 
+    padding: 30px 40px;
+    border-radius: 8px;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.titulo-promocion {
+    font-family: 'Playfair Display', serif;
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.subtitulo-promocion, .descuento-porcentaje {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    font-weight: 700;
+    line-height: 1;
+    margin: 0;
+    color: #960018; 
+}
+
+.texto-secundario {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.1em;
+    color: #555;
+    margin: 15px 0 25px 0;
+}
+
+/* Estilo para el Código de Descuento */
+.codigo-descuento {
+    background-color: #f7f7f7;
+    border: 2px dashed #960018;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 0 auto 20px auto;
+    max-width: 250px;
+}
+
+.codigo-descuento p {
+    font-family: 'Lato', sans-serif;
+    font-size: 0.9em;
+    color: #777;
+    margin: 0;
+}
+
+.codigo-descuento .codigo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #960018;
+}
+
+.boton-promocion {
+    display: inline-block;
+    background-color: #D2B48C; 
+    color: #333;
+    text-decoration: none;
+    padding: 12px 25px;
+    font-size: 1em;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.boton-promocion:hover {
+    background-color: #F5E8C7;
+}
+
+/* =============== ESTILOS PARA LA PÁGINA DE PROMOCIONES/OFERTAS ==================== */
+
+/* Hero Section de Promociones */
+.promociones-hero-section {
+    background-image: url(imagenes/thumb-1920-873362.jpg); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 350px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    z-index: 0;
+}
+
+/* Sombra/Oscurecimiento para el Hero de Promociones */
+.promociones-hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); 
+    z-index: 1;
+}
+
+/* Título "Promociones del Día" */
+.promociones-hero-contenido {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+.titulo-promociones-hero {
+    font-family: 'Dancing Script'; 
+    font-size: 4.5em; 
+    color: white; 
+    font-weight: 700; 
+    margin: 0;
+    line-height: 1;
+}
+
+/* Sección de Contenido Blanco con Productos */
+.promociones-contenido-blanco {
+    background-color: white;
+    padding: 60px 20px;
+    text-align: center;
+    margin-bottom: 50px; 
+}
+
+/* Cuadrícula de Promociones */
+.promociones-cuadricula {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap; 
+}
+
+/* Tarjeta de Promoción Individual */
+.promocion-card {
+    width: 30%; 
+    max-width: 300px; 
+    text-align: center;
+    border: 1px solid #eee; 
+    border-radius: 8px;
+    overflow: hidden; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.promocion-card:hover {
+    transform: translateY(-5px); 
+}
+
+.promocion-card img {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover; 
+    display: block; 
+}
+
+/* Descripción de la Promoción */
+.descripcion-promocion {
+    font-family: 'Lato', sans-serif; 
+    font-size: 1.1em; 
+    color: #666; 
+    padding: 15px 10px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* ============ ESTILOS PARA LA TABLA DE HORARIOS EN CONTACTO.HTML ================== */
+
+.titulo-tabla {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4em;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.tabla-horarios {
+    width: 90%; 
+    max-width: 400px;
+    margin: 0 auto 30px auto; 
+    border-collapse: collapse; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    border-radius: 8px;
+    overflow: hidden; 
+}
+
+.tabla-horarios th, .tabla-horarios td {
+    padding: 12px 15px;
+    text-align: left;
+    font-family: 'Lato', sans-serif;
+}
+
+/* Estilos de la cabecera de la tabla (Día y Horario) */
+.tabla-horarios thead tr {
+    background-color: #D2B48C; 
+    color: #333;
+    font-weight: bold;
+}
+
+/* Estilos para las filas del cuerpo */
+.tabla-horarios tbody tr {
+    border-bottom: 1px solid #ddd;
+    background-color: #f9f9f9;
+}
+
+.tabla-horarios tbody tr:nth-child(even) {
+    background-color: #ffffff; 
+}
+
+/* Estilo para el fin de semana o días especiales */
+.tabla-horarios .dia-especial {
+    font-weight: bold;
+    color: #960018; 
+}
+
+/* ============= ESTILOS PARA LA PÁGINA DE PEDIDOS/TIENDA  ================== */
+
+/* Estilo del Hero de la Tienda  */
+.seccion-tienda-hero {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #F5E8C7; 
+}
+.contenedor-titulo-tienda {
+    margin: 0 auto;
+}
+.seccion-tienda-hero p {
+    font-family: 'Lato', sans-serif;
+    color: #333;
+    font-size: 1.1em;
+}
+
+
+/* ------ Estructura de la Cuadrícula de Productos ------ */
+
+.seccion-productos-tienda {
+    padding: 50px 20px;
+    background-color: white;
+}
+
+.titulo-categoria-tienda {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2em;
+    color: #444;
+    text-align: center;
+    margin-bottom: 40px;
+    padding-top: 20px;
+}
+
+.productos-cuadricula-tienda {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.categoria-productos {
+    background-color: #FFFFFF; /* Fondo Blanco para separarlo del color principal */
+    border-radius: 10px; /* Bordes redondeados */
+    padding: 30px; /* Espacio interno */
+    margin-bottom: 50px; /* Espacio entre las secciones */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave para que resalte */
+}
+
+/* Estilo para el botón AGREGAR */
+.tarjeta-producto  {
+    
+    display: block; 
+    text-align: center;
+    text-decoration: none; 
+    
+    /* Colores y forma del botón */
+    background-color: #9C3030; 
+    color: #FFFFFF; 
+    padding: 10px 0; 
+    border-radius: 0 0 8px 8px; 
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease, transform 0.1s ease; /* Para la animación */
+}
+
+/* Efecto al pasar el mouse (HOVER) */
+.tarjeta-producto a:hover {
+    background-color: #7B2424; 
+    cursor: pointer; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); 
+}
+
+/* Efecto al hacer click (ACTIVE) */
+.tarjeta-producto a:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* ---- Estilo de cada Tarjeta de Producto (Producto-Card) ---- */
+
+.producto-card-tienda {
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    background-color: white;
+    
+    
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s;
+}
+
+.producto-card-tienda:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); 
+}
+
+.producto-card-tienda img {
+    width: 100%;
+    height: 250px; 
+    object-fit: cover; 
+    display: block;
+}
+
+/* Contenido Principal */
+.contenido-principal-tienda {
+    flex-grow: 1; 
+}
+
+.navegacion-links {
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center; /
+}
+
+/* Estilos de la lista de enlaces */
+.lista-enlaces {
+    list-style: none; 
+    display: flex;
+    gap: 20px; /* Espacio entre los enlaces */
+}
+
+.carrito-header {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #9C3030; 
+    font-weight: 600;
+    margin-left: 30px; 
+}
+
+.carrito-total {
+    color: #4A3A2C; 
+    margin-left: 5px;
+}
+
+
+/* ======= AJUSTES RESPONSIVOS (PARA MÓVILES) ======= */
+
+/* Ajuste de la cuadrícula de productos en pantallas pequeñas */
+@media (max-width: 650px) {
+    /* En pantallas de 650px o menos, la cuadrícula pasa a una sola columna */
+    .productos-cuadricula-tienda {
+        grid-template-columns: 1fr; 
+        gap: 20px; 
+        padding: 0 10px; 
+    }
+
+    /* Reducimos la altura de la imagen para que no ocupe demasiado espacio vertical */
+    .producto-card-tienda img {
+        height: 220px; 
+    }
+
+}
+
+/* Ajustes Responsivos para HEADER */
+/* 1. HACE QUE LAS COLUMNAS SE APILEN */
+@media (max-width: 768px) {
+    .footer-contenedor {
+        display: flex; 
+        flex-direction: column; 
+        align-items: center; 
+        text-align: center; 
+        padding: 20px 0;
+    }
+
+    /* 2. DA ESPACIO ENTRE LAS SECCIONES APILADAS */
+    .columna-footer {
+        width: 90%; /* Hace que la columna ocupe casi todo el ancho */
+        margin-bottom: 25px; /* Añade un buen espacio vertical */
+    }
+
+    /* 3. Ajusta el logo y texto pequeño si es necesario */
+    .imagen-logo-footer {
+        position: static; /* Quita el posicionamiento absoluto en móvil */
+        margin: 0 auto 10px auto; /* Centra la imagen si está visible */
+    }
+    
+    /* 4. Asegura que el Copyright se vea bien */
+    .copyright-texto {
+        font-size: 0.8em;
+        padding: 15px;
+    }
+}
+
+/* Ajustes Responsivos para FOOTER (Tablet) */
+@media (max-width: 990px) {
+    .contenedor-columnas {
+        justify-content: space-around; 
+    }
+    .columna {
+        width: 40%; 
+        text-align: left;
+        margin: 15px 0;
+    }
+    .imagen-logo-footer { 
+        display: none; 
+    }
+} 
+
+
+/* Ajustes Responsivos para FOOTER (Móvil) */
+@media (max-width: 550px) {
+    .pie-de-pagina {
+        padding: 30px 15px 10px 15px; 
+    }
+    .contenedor-columnas {
+        flex-direction: column; 
+        align-items: center;
+        text-align: center;
+    }
+    .columna {
+        width: 100%;
+        margin: 15px 0;
+    }
+    .pie-de-pagina h4, .pie-de-pagina h3 {
+        border-bottom: none; 
+    }
+    .logo-y-nombre {
+        justify-content: center; 
+    }
+    .redes-sociales {
+    
+        justify-content: center;
+    }
+}
+
+.navegacion-links {
+    display: flex;
+    justify-content: flex-end; /* Coloca la lista y el carrito a la derecha */
+    align-items: center; /* Centra verticalmente */
+    
+}
+
+/* Estilos de la lista de enlaces */
+.lista-enlaces {
+    list-style: none; 
+    display: flex;
+    gap: 20px; 
+}
+
+.carrito-header {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #9C3030; 
+    font-weight: 600;
+    margin-left: 30px; 
+}
+
+.carrito-total {
+    color: #4A3A2C; /* Color de fondo, o un tono neutro */
+    margin-left: 5px;
+}
